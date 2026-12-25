@@ -1,0 +1,9 @@
+name: armsort
+channels:
+  - defaults
+dependencies:
+  - numpy
+  - opencv
+  - python=3.11
+  - pybullet
+prefix: D:\anaconda\envs\armsort
