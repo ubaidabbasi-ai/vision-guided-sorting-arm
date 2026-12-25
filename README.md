@@ -11,6 +11,10 @@ A simulated Franka Panda arm that detects coloured cubes and sorts them into mat
 ## Result
 6/6 cubes sorted in the first full run.
 
+https://github.com/user-attachments/assets/44c4e2fb-df8c-49ff-ad3f-01b50227e20e
+
+
+
 ## Run it
 ```
 conda create -n armsort -c conda-forge python=3.11 pybullet opencv numpy
@@ -18,6 +22,4 @@ conda activate armsort
 python sorting_arm.py
 ```
 
-Built with AI assistance.
-
-## Demo
+### Built with AI assistance.
